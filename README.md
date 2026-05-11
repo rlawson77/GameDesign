@@ -1,45 +1,41 @@
-# CSE 310 - Sprint Time Log
+# Project Title (Update)
 
-Name:
+Add a description of your project here.
 
-Sprint #:
+## Instructions for Build and Use
 
-## Instructions
+Steps to build and/or run the software:
 
-Record all CSE 310 work that you do either inside class or outside of class.  Include time learning, practicing, developing, testing, and documenting.  It is important to update this log every day.
+1. First step here
+2.
+3.
 
-For the Category column, record one of the following:
-* IM - You are working on your Individual Module (Don't include Planning Meeting in class)
-* TP - You are working on your Team Project (include Team Project Work Days)
-* MTG - You are in one of the following class meetings: Planning, Stand-Up, Team Review, or Individual Review
+Instructions for using the software:
 
-The expected minimum amount of time each Sprint for each category is as follows:
+1. First step here
+2.
+3.
 
-|Categroy                       |Total Time (Hours:Minutes)|
-|-------------------------------|:------------------------:|
-|IM - Individual Module         |          10:00           |
-|TP - Team Project              |           4:00           |
-|MTG - Class Meetings           |           4:00           |
-|**TOTAL**                      |        **18:00**         |
+## Development Environment
 
-## Time Log
+To recreate the development environment, you need the following software and/or libraries with the specified versions:
 
-|Date      |Start Time|Category|Description                                 |Total Minutes|
-|----------|----------|:------:|--------------------------------------------|:-----------:|
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
+* First thing here
+*
+*
 
-_Note: Add more rows as needed._
+## Useful Websites to Learn More
 
-## Sprint Totals
+I found these websites useful in developing this software:
 
-|Categroy                       |Total Time (Hours:Minutes)|
-|-------------------------------|:------------------------:|
-|IM - Individual Module         |                          |
-|TP - Team Project              |                          |
-|MTG - Class Meetings           |                          |
-|**TOTAL**                      |                          |
+* [Website Title](Link)
+*
+*
+
+## Future Work
+
+The following items I plan to fix, improve, and/or add to this project in the future:
+
+* [ ] First thing here
+* [ ]
+* [ ]
